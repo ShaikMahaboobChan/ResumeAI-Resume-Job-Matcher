@@ -1,0 +1,54 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+pytest_cache/
+coverage/
+.coverage
+htmlcov/
+
+# Local DB & uploaded private files (keep out of GitHub)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+backend/storage/*
+!backend/storage/.gitkeep
+
+# Node / Next.js / Builds
+node_modules/
+.next/
+frontend/.next/
+frontend/out/
+dist/
+build/
+frontend/tsconfig.tsbuildinfo
+*.log
+*.tmp
+*.bak
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
